@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "1": {
+      "id": "lvzhou_short_sunyanzi",
+      "source_audio": "source/lvzhou_lead_short.wav",
+      "reference_audio": "reference/sun_yanzi.wav"
+    },
+    "2": {
+      "id": "lvzhou_sunyanzi",
+      "source_audio": "source/lvzhou_lead.wav",
+      "reference_audio": "reference/sun_yanzi.wav"
+    },
+    "3": {
+      "id": "lvzhou_short_sunyanzi_plus2",
+      "source_audio": "source/lvzhou_lead_short.wav",
+      "reference_audio": "reference/sun_yanzi.wav"
+    }
+  }
+}

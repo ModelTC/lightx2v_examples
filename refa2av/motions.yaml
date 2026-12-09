@@ -1,0 +1,37 @@
+# H3 v0.1 RefA2AV example: 957 frames at 24 fps.
+# Frame indices start at 0; motion cues activate at the next 17-frame boundary.
+# Submit the complete list with the request; prompts are encoded as needed.
+
+- frame: 0
+  text: |-
+    [Shot 1] A static vertical medium close-up frames <Subject 1> indoors in her dark blue off-shoulder lace top against the pale paneled wall. Lifting her right arm high beside her cheeks and shoulders with the open palm facing the lens, <Subject 1> (S1) swings her hand in three wide, energetic side-to-side arcs while swaying her upper body and beaming at the camera, speaking in an upbeat, sweet, and expressive female voice matching <Audio 1>: <d>[Chinese] 欢迎来到直播间！</d>
+- frame: 85
+  text: |-
+    [Shot 1] A static vertical medium close-up frames <Subject 1> indoors in her dark blue off-shoulder lace top against the pale paneled wall. Bringing both forearms up across at upper-chest and collarbone height to form a bold, unmistakable X sign in front of the camera while shaking her head emphatically from side to side, <Subject 1> (S1), speaking in an upbeat, sweet, and expressive female voice matching <Audio 1>, warns clearly: <d>[Chinese] 今天状态超好。</d>
+- frame: 170
+  text: |-
+    [Shot 1] A static vertical medium close-up frames <Subject 1> indoors in her dark blue off-shoulder lace top against the pale paneled wall. Bringing both hands wide apart and clapping her palms together at upper-chest and collarbone height in three big, spirited rhythmic claps with lively shoulder bounce, <Subject 1> (S1), speaking in an upbeat, sweet, and expressive female voice matching <Audio 1>, calls out: <d>[Chinese] 全是实测干货。</d>
+- frame: 255
+  text: |-
+    [Shot 1] A static vertical medium close-up frames <Subject 1> indoors in her dark blue off-shoulder lace top against the pale paneled wall. Turning her upper torso noticeably to the side and sweeping her open arm in a wide, dramatic arc toward the display area beside her in the frame while looking back at the lens, <Subject 1> (S1), speaking in an upbeat, sweet, and expressive female voice matching <Audio 1>, presents: <d>[Chinese] 千万别踩雷区。</d>
+- frame: 340
+  text: |-
+    [Shot 1] A static vertical medium close-up frames <Subject 1> indoors in her dark blue off-shoulder lace top against the pale paneled wall. Lifting both shoulders high in an exaggerated, theatrical shrug while spreading both upturned palms wide apart at upper-chest and collarbone height with raised eyebrows, <Subject 1> (S1), speaking in an upbeat, sweet, and expressive female voice matching <Audio 1>, laughs: <d>[Chinese] 这套妆容超美。</d>
+- frame: 425
+  text: |-
+    [Shot 1] A static vertical medium close-up frames <Subject 1> indoors in her dark blue off-shoulder lace top against the pale paneled wall. Leaning her upper body noticeably closer to the lens and cupping her right hand wide behind her right ear with an eager, expectant grin, <Subject 1> (S1), speaking in an upbeat, sweet, and expressive female voice matching <Audio 1>, asks: <d>[Chinese] 感谢大家支持。</d>
+- frame: 510
+  text: |-
+    [Shot 1] A static vertical medium close-up frames <Subject 1> indoors in her dark blue off-shoulder lace top against the pale paneled wall. Extending both hands forward toward the lens at upper-chest and collarbone height with palms facing up and curling all fingers inward twice in a bold 'come closer' beckoning wave, <Subject 1> (S1), speaking in an upbeat, sweet, and expressive female voice matching <Audio 1>, invites the viewer: <d>[Chinese] 咱们互动起来。</d>
+- frame: 595
+  text: |-
+    [Shot 1] A static vertical medium close-up frames <Subject 1> indoors in her dark blue off-shoulder lace top against the pale paneled wall. Touching her right fingertips lightly beneath her chin and sweeping the whole right arm forward and outward toward the lens in a grand flying-kiss arc without covering her mouth, <Subject 1> (S1), speaking in an upbeat, sweet, and expressive female voice matching <Audio 1>, bids farewell: <d>[Chinese] 快戳下方链接。</d>
+- frame: 680
+  text: |-
+    [Shot 1] A static vertical medium close-up frames <Subject 1> indoors in her dark blue off-shoulder lace top against the pale paneled wall. Clenching both hands into tight fists high beside her cheeks and shoulders and pumping both arms vigorously up and down twice with lifted shoulders and an excited grin, <Subject 1> (S1), speaking in an upbeat, sweet, and expressive female voice matching <Audio 1>, cheers loudly: <d>[Chinese] 马上给你们排。</d>
+- frame: 765
+  text: |-
+    [Shot 1] A static vertical medium close-up frames <Subject 1> indoors in her dark blue off-shoulder lace top against the pale paneled wall. Raising both arms high beside her cheeks and shoulders and curving both hands inward above her head to form a large, unmistakable overhead heart arch with a sweet head tilt, <Subject 1> (S1), speaking in an upbeat, sweet, and expressive female voice matching <Audio 1>, says warmly: <d>[Chinese] 惊喜福利驾到。</d>
+- frame: 850
+  text: |-
+    [Shot 1] A static vertical medium close-up frames <Subject 1> indoors in her dark blue off-shoulder lace top against the pale paneled wall. Snapping her right hand up to her right brow in a sharp, high-contrast two-finger salute with squared shoulders and a decisive nod, <Subject 1> (S1), speaking in an upbeat, sweet, and expressive female voice matching <Audio 1>, declares: <d>[Chinese] 咱们下期再见！</d>

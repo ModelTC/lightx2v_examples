@@ -1,0 +1,74 @@
+# H3 v0.1 RefA2V n03 example: 974 frames at 24 fps.
+# Source: test_refa2v_refpick1110_n03_gen180s.json, first 23 motion cues.
+# Frame indices start at 0; motion cues activate at the next 17-frame boundary.
+# Submit the complete list with the request; prompts are encoded as needed.
+
+- frame: 0
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. Tilting her head thoughtfully while lifting her left palm slightly upward and then easing her hands back to rest, <Subject 1> (S1) speaks in the voice of the reused source speech, with lip movement following the reused source speech.
+- frame: 68
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. <Subject 1> eases out of the previous gesture and brings her hands back to a calm clasp in front of her waist, smiling silently at the camera, with lip movement following the reused source speech.
+- frame: 85
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. Lifting her left hand slightly to count off a key point with her index finger before returning her hands to rest, <Subject 1> (S1) speaks in the voice of the reused source speech, with lip movement following the reused source speech.
+- frame: 153
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. <Subject 1> eases out of the previous gesture and brings her hands back to a calm clasp in front of her waist, smiling silently at the camera, with lip movement following the reused source speech.
+- frame: 170
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. Giving a clear nod while making a small, measured chopping motion with her right hand at chest level before easing back, <Subject 1> (S1) speaks in the voice of the reused source speech, with lip movement following the reused source speech.
+- frame: 238
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. <Subject 1> eases out of the previous gesture and brings her hands back to a calm clasp in front of her waist, smiling silently at the camera, with lip movement following the reused source speech.
+- frame: 255
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. Raising her right hand from waist height with an open palm facing upward and then easing it back to rest, <Subject 1> (S1) speaks in the voice of the reused source speech, with lip movement following the reused source speech.
+- frame: 323
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. <Subject 1> eases out of the previous gesture and brings her hands back to a calm clasp in front of her waist, smiling silently at the camera, with lip movement following the reused source speech.
+- frame: 340
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. Shifting her right hand slightly to her right and her left hand to her left to compare two ideas before returning to rest, <Subject 1> (S1) speaks in the voice of the reused source speech, with lip movement following the reused source speech.
+- frame: 408
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. <Subject 1> eases out of the previous gesture and brings her hands back to a calm clasp in front of her waist, smiling silently at the camera, with lip movement following the reused source speech.
+- frame: 425
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. Raising both palms halfway up in front of her torso with a warm encouraging smile and then settling them back to rest, <Subject 1> (S1) speaks in the voice of the reused source speech, with lip movement following the reused source speech.
+- frame: 493
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. <Subject 1> eases out of the previous gesture and brings her hands back to a calm clasp in front of her waist, smiling silently at the camera, with lip movement following the reused source speech.
+- frame: 510
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. Opening both hands outward slightly at chest height in a welcoming gesture before bringing them back to rest, <Subject 1> (S1) speaks in the voice of the reused source speech, with lip movement following the reused source speech.
+- frame: 578
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. <Subject 1> eases out of the previous gesture and brings her hands back to a calm clasp in front of her waist, smiling silently at the camera, with lip movement following the reused source speech.
+- frame: 595
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. Bringing her right hand gently toward her upper chest in earnest emphasis and then lowering it back to rest, <Subject 1> (S1) speaks in the voice of the reused source speech, with lip movement following the reused source speech.
+- frame: 663
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. <Subject 1> eases out of the previous gesture and brings her hands back to a calm clasp in front of her waist, smiling silently at the camera, with lip movement following the reused source speech.
+- frame: 680
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. Tilting her head thoughtfully while lifting her left palm slightly upward and then easing her hands back to rest, <Subject 1> (S1) speaks in the voice of the reused source speech, with lip movement following the reused source speech.
+- frame: 748
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. <Subject 1> eases out of the previous gesture and brings her hands back to a calm clasp in front of her waist, smiling silently at the camera, with lip movement following the reused source speech.
+- frame: 765
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. Lifting her left hand slightly to count off a key point with her index finger before returning her hands to rest, <Subject 1> (S1) speaks in the voice of the reused source speech, with lip movement following the reused source speech.
+- frame: 833
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. <Subject 1> eases out of the previous gesture and brings her hands back to a calm clasp in front of her waist, smiling silently at the camera, with lip movement following the reused source speech.
+- frame: 850
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. Giving a clear nod while making a small, measured chopping motion with her right hand at chest level before easing back, <Subject 1> (S1) speaks in the voice of the reused source speech, with lip movement following the reused source speech.
+- frame: 918
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. <Subject 1> eases out of the previous gesture and brings her hands back to a calm clasp in front of her waist, smiling silently at the camera, with lip movement following the reused source speech.
+- frame: 935
+  text: |-
+    [Shot 1] A static vertical medium shot frames <Subject 1> in a navy cardigan over a cream mock-neck sweater with a floral scarf before an illuminated modern plaza at dusk. Raising her right hand from waist height with an open palm facing upward and then easing it back to rest, <Subject 1> (S1) speaks in the voice of the reused source speech, with lip movement following the reused source speech.
